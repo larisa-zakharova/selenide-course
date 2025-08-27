@@ -35,7 +35,7 @@ public class SelenideRepositorySearch {
         // 3. проверка: заголовок selenide/selenide
         $("#repository-container-header").shouldHave(text("selenide / selenide"));
 
-        sleep(5000);
+        //sleep(5000);
 
     }
 }

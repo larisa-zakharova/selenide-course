@@ -18,6 +18,6 @@ public class BestContributorToSelenide {
         // 3. проверка: во всплывающем окне есть текст Andrei Solntsev
         $(".Popover-message").shouldHave(text(("Andrei Solntsev")));
 
-        sleep(5000);
+        //sleep(5000);
     }
 }
